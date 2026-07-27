@@ -1,0 +1,42 @@
+export const courses = [
+  {
+    id: "1",
+    code: "DCIT 201",
+    title: "Programming I",
+    instructor: "Dr. Mensah",
+    credits: 3,
+    schedule: "Mon & Wed 10:00-11:30",
+  },
+  {
+    id: "2",
+    code: "DCIT 203",
+    title: "Digital and Logical Systems",
+    instructor: "Prof. Asante",
+    credits: 3,
+    schedule: "Tue & Thu 8:00-9:30",
+  },
+  {
+    id: "3",
+    code: "DCIT 205",
+    title: "Database Systems",
+    instructor: "Dr. Adjei",
+    credits: 3,
+    schedule: "Mon & Wed 14:00-15:30",
+  },
+  {
+    id: "4",
+    code: "MATH 201",
+    title: "Linear Algebra",
+    instructor: "Dr. Osei",
+    credits: 3,
+    schedule: "Tue & Thu 10:00-11:30",
+  },
+  {
+    id: "5",
+    code: "UGRC 210",
+    title: "Academic Writing II",
+    instructor: "Mrs. Ankrah",
+    credits: 2,
+    schedule: "Fri 9:00-11:00",
+  },
+];
